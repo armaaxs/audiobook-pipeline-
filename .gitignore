@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.venv/
+dist/
+build/
+*.egg-info/
+output/
+*.png
+keyz.txt
+.env
+.env.*
+
+*.epub
+*.mp3
+*.wav
